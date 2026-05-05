@@ -1,0 +1,24 @@
+# Build artifacts
+obj/
+*.o
+*.a
+*.so
+
+# Binaries
+nanotekspice
+unit_tests
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
